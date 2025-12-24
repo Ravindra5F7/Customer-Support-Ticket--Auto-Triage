@@ -1,0 +1,6 @@
+Ticket_ID,Subject,Description,Category,Priority,Timestamp
+1,Login error,Unable to login to my account,Account Management,High,2024-01-01
+2,Payment failed,Money deducted but order not placed,Billing Inquiry,High,2024-01-02
+3,App crash,App crashes on clicking submit,Bug Report,Medium,2024-01-03
+4,New feature request,Please add dark mode,Feature Request,Low,2024-01-04
+5,Slow performance,Application is very slow,Technical Issue,Medium,2024-01-05
